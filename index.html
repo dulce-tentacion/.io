@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Tentación | Heladería, Frutería y Cafetería</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-card img { width: 100%; height: 140px; object-fit: cover; border-radius: 8px 8px 0 0; margin-bottom: 10px; display: block; }
+    </style>
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-brand">
+                <img src="logo.svg" alt="Logo Dulce Tentación" class="brand-logo-img">
+                <div class="brand-text">
+                    <h1>Dulce Tentación</h1>
+                    <span>Heladería • Frutería • Cafetería</span>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#menu-productos">Menú</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-hero">
+        <div class="hero-overlay">
+            <div class="hero-body-content">
+                <h2>¡Un universo de sabor adaptado para ti!</h2>
+                <p>Explora nuestras deliciosas opciones preparadas con los ingredientes más frescos de la casa.</p>
+                <a href="#menu-productos" class="action-btn">Ver Menú</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-productos" class="menu-container-section">
+        <div class="section-header">
+            <h2>Nuestro Menú</h2>
+            <p>Selecciona tu categoría favorita</p>
+        </div>
+
+        <div class="menu-tabs">
+            <button class="menu-tab-trigger active" data-target="heladeria">🍦 Heladería</button>
+            <button class="menu-tab-trigger" data-target="fruteria">🍓 Frutería</button>
+            <button class="menu-tab-trigger" data-target="malteadas">🥤 Malteadas</button>
+            <button class="menu-tab-trigger" data-target="obleas">🧇 Obleas</button>
+            <button class="menu-tab-trigger" data-target="bebidas">🍹 Bebidas</button>
+            <button class="menu-tab-trigger" data-target="cafeteria">☕ Cafetería</button>
+        </div>
+
+        <div class="menu-display">
+            <!-- Panel Heladería -->
+            <div id="heladeria" class="category-panel active">
+                <div class="menu-subcategory-title">
+                    <h3>✨ Conos ✨</h3>
+                    <p>Todos los conos incluyen: Sabor de helado, salsa, galleta, pepitas o chispitas</p>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Cono Clásico Sencillo" data-price="$3.500">
+                        <img src="Cono.svg" alt="Cono">
+                        <div class="card-details">
+                            <span class="badge">Conos</span>
+                            <h3>Cono Clásico Sencillo</h3>
+                            <p>1 Sabor de helado con toda la tradición de la casa.</p>
+                        </div>
+                        <div class="card-footer-price"><span class="price">$3.500</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Cono Clásico Doble" data-price="$6.000">
+                        <img src="Cono.svg" alt="Cono">
+                        <div class="card-details">
+                            <span class="badge">Conos</span>
+                            <h3>Cono Clásico Doble</h3>
+                            <p>2 Sabores de helado para el doble de placer.</p>
+                        </div>
+                        <div class="card-footer-price"><span class="price">$6.000</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-subcategory-title" style="margin-top: 40px;"><h3>✨ Canastas ✨</h3></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Canasta Sencilla" data-price="$4.200">
+                        <img src="Canasta.svg" alt="Canasta">
+                        <div class="card-details"><h3>Canasta Sencilla</h3><p>1 Sabor de helado, salsa y 1 topping clásico.</p></div>
+                        <div class="card-footer-price"><span class="price">$4.200</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Canasta Doble" data-price="$7.000">
+                        <img src="Canasta.svg" alt="Canasta">
+                        <div class="card-details"><h3>Canasta Doble</h3><p>2 Sabores de helado, salsa, 1 topping premium y 1 topping clásico.</p></div>
+                        <div class="card-footer-price"><span class="price">$7.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Canasta Triple" data-price="$9.000">
+                        <img src="Canasta.svg" alt="Canasta">
+                        <div class="card-details"><h3>Canasta Triple</h3><p>3 Sabores de helado, salsa, 1 topping premium y 1 topping clásico.</p></div>
+                        <div class="card-footer-price"><span class="price">$9.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Canasta Cuatro Sabores" data-price="$11.000">
+                        <img src="Canasta.svg" alt="Canasta">
+                        <div class="card-details"><h3>Canasta Cuatro Sabores</h3><p>4 Sabores de helado, salsa, 1 topping premium y 1 topping clásico.</p></div>
+                        <div class="card-footer-price"><span class="price">$11.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Canasta Cinco Sabores" data-price="$13.000">
+                        <img src="Canasta.svg" alt="Canasta">
+                        <div class="card-details"><h3>Canasta Cinco Sabores</h3><p>5 Sabores de helado, salsa, 1 topping premium y 1 topping clásico.</p></div>
+                        <div class="card-footer-price"><span class="price">$13.000</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel Frutería -->
+            <div id="fruteria" class="category-panel">
+                <div class="menu-subcategory-title"><h3>✨ Guanabanazos ✨</h3></div>
+                <div class="menu-subcategory-title"><h4>Opción Base (Eliges salsa al pedir)</h4></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Guanabanazo Pequeño" data-price="$6.000"><img src="Guanabanazo.svg" alt="Guanabanazo"><div class="card-details"><h3>Guanabanazo Pequeño</h3><p>10 Onz</p></div><div class="card-footer-price"><span class="price">$6.000</span></div></div>
+                    <div class="product-card clickable" data-product="Guanabanazo Mediano" data-price="$9.000"><img src="Guanabanazo.svg" alt="Guanabanazo"><div class="card-details"><h3>Guanabanazo Mediano</h3><p>12 Onz</p></div><div class="card-footer-price"><span class="price">$9.000</span></div></div>
+                    <div class="product-card clickable" data-product="Guanabanazo Grande" data-price="$11.000"><img src="Guanabanazo.svg" alt="Guanabanazo"><div class="card-details"><h3>Guanabanazo Grande</h3><p>16 Onz</p></div><div class="card-footer-price"><span class="price">$11.000</span></div></div>
+                </div>
+
+                <div class="menu-subcategory-title" style="margin-top: 20px;"><h4>Guanabanazo Frutos Amarillos</h4></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Guanabanazo Frutos Amarillos Pequeño" data-price="$9.000"><img src="Guanabanazo.svg" alt="Fruta"><div class="card-details"><h3>Pequeño</h3><p>10 Onz - Banano, mango, maracuyá, durazno y salsa de maracuyá</p></div><div class="card-footer-price"><span class="price">$9.000</span></div></div>
+                    <div class="product-card clickable" data-product="Guanabanazo Frutos Amarillos Mediano" data-price="$11.000"><img src="Guanabanazo.svg" alt="Fruta"><div class="card-details"><h3>Mediano</h3><p>12 Onz - Banano, mango, maracuyá, durazno y salsa de maracuyá</p></div><div class="card-footer-price"><span class="price">$11.000</span></div></div>
+                    <div class="product-card clickable" data-product="Guanabanazo Frutos Amarillos Grande" data-price="$13.000"><img src="Guanabanazo.svg" alt="Fruta"><div class="card-details"><h3>Grande</h3><p>16 Onz - Banano, mango, maracuyá, durazno y salsa de maracuyá</p></div><div class="card-footer-price"><span class="price">$13.000</span></div></div>
+                </div>
+
+                <div class="menu-subcategory-title" style="margin-top: 20px;"><h4>Guanabanazo Frutos Rojos</h4></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Guanabanazo Frutos Rojos Pequeño" data-price="$9.000">
+                        <img src="Guanabanazo Frutos Rojos.svg" alt="Guanabanazo Frutos Rojos">
+                        <div class="card-details"><h3>Pequeño</h3><p>10 Onz - Fresa, mora, cereza y salsa de mora</p></div>
+                        <div class="card-footer-price"><span class="price">$9.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Guanabanazo Frutos Rojos Mediano" data-price="$11.000">
+                        <img src="Guanabanazo Frutos Rojos.svg" alt="Guanabanazo Frutos Rojos">
+                        <div class="card-details"><h3>Mediano</h3><p>12 Onz - Fresa, mora, cereza y salsa de mora</p></div>
+                        <div class="card-footer-price"><span class="price">$11.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Guanabanazo Frutos Rojos Grande" data-price="$13.000">
+                        <img src="Guanabanazo Frutos Rojos.svg" alt="Guanabanazo Frutos Rojos">
+                        <div class="card-details"><h3>Grande</h3><p>16 Onz - Fresa, mora, cereza y salsa de mora</p></div>
+                        <div class="card-footer-price"><span class="price">$13.000</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-subcategory-title" style="margin-top: 20px;"><h3>✨ Fresas con Crema más Helado ✨</h3></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Fresas con Helado 10 Onz" data-price="$11.000"><img src="Fresas con Crema.svg" alt="Fresas"><div class="card-details"><h3>10 Onzas</h3><p>Fresas, Crema, Salsa, 1 Topping, Helado.</p></div><div class="card-footer-price"><span class="price">$11.000</span></div></div>
+                    <div class="product-card clickable" data-product="Fresas con Helado 12 Onz" data-price="$14.000"><img src="Fresas con Crema.svg" alt="Fresas"><div class="card-details"><h3>12 Onzas</h3><p>Fresas, Crema, Salsa, 2 Toppings, Helado.</p></div><div class="card-footer-price"><span class="price">$14.000</span></div></div>
+                    <div class="product-card clickable" data-product="Fresas con Helado 16 Onz" data-price="$17.000"><img src="Fresas con Crema.svg" alt="Fresas"><div class="card-details"><h3>16 Onzas</h3><p>Fresas, Crema, Salsa, 3 Toppings, Helado.</p></div><div class="card-footer-price"><span class="price">$17.000</span></div></div>
+                </div>
+
+                <div class="menu-subcategory-title" style="margin-top: 40px;"><h3>✨ Ensaladas ✨</h3></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Ensalada Pequeña Sencilla" data-price="$9.000"><img src="Ensaladas Corrientes.svg" alt="Ensalada"><div class="card-details"><h3>Ensalada Pequeña Sencilla</h3></div><div class="card-footer-price"><span class="price">$9.000</span></div></div>
+                    <div class="product-card clickable" data-product="Ensalada Pequeña Con Helado" data-price="$12.000"><img src="Ensaladas Corrientes.svg" alt="Ensalada"><div class="card-details"><h3>Ensalada Pequeña Con Helado</h3></div><div class="card-footer-price"><span class="price">$12.000</span></div></div>
+                    <div class="product-card clickable" data-product="Ensalada Pequeña Mixta" data-price="$14.000"><img src="Ensaladas Corrientes.svg" alt="Ensalada"><div class="card-details"><h3>Ensalada Pequeña Mixta</h3><p>Queso y Coco</p></div><div class="card-footer-price"><span class="price">$14.000</span></div></div>
+                    <div class="product-card clickable" data-product="Ensalada Mediana Sencilla" data-price="$14.000"><img src="Ensaladas Especiales.svg" alt="Ensalada"><div class="card-details"><h3>Ensalada Mediana Sencilla</h3></div><div class="card-footer-price"><span class="price">$14.000</span></div></div>
+                    <div class="product-card clickable" data-product="Ensalada Mediana Con Helado" data-price="$17.000"><img src="Ensaladas Especiales.svg" alt="Ensalada"><div class="card-details"><h3>Ensalada Mediana Con Helado</h3></div><div class="card-footer-price"><span class="price">$17.000</span></div></div>
+                    <div class="product-card clickable" data-product="Ensalada Mediana Mixta" data-price="$18.000"><img src="Ensaladas Especiales.svg" alt="Ensalada"><div class="card-details"><h3>Ensalada Mediana Mixta</h3><p>Queso y Coco</p></div><div class="card-footer-price"><span class="price">$18.000</span></div></div>
+                </div>
+
+                <div class="menu-subcategory-title" style="margin-top: 40px;"><h3>✨ Otros Postres ✨</h3></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Banana split" data-price="$12.000">
+                        <img src="Ensaladas Tencación.svg" alt="Banana Split">
+                        <div class="card-details"><h3>Banana split</h3></div>
+                        <div class="card-footer-price"><span class="price">$12.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Brownie con helado" data-price="$12.000">
+                        <div class="card-details" style="padding-top: 15px;"><h3>Brownie con helado</h3></div>
+                        <div class="card-footer-price"><span class="price">$12.000</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel Malteadas -->
+            <div id="malteadas" class="category-panel">
+                <div class="menu-subcategory-title"><h3>🥤 Malteadas Tradicionales</h3></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Malteada Tradicional" data-price="$12.000">
+                        <img src="Malteadas.svg" alt="Malteada Tradicional">
+                        <div class="card-details">
+                            <h3>Malteada Tradicional</h3>
+                            <p>Leche, Helado, Salsa, Chantilly, Cereza y Barquillo.</p>
+                        </div>
+                        <div class="card-footer-price"><span class="price">$12.000</span></div>
+                    </div>
+                </div>
+
+                <div class="menu-subcategory-title" style="margin-top: 30px;"><h3>✨ Sabores Especiales ✨</h3></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Malteada Oreo" data-price="$13.000">
+                        <img src="Malteadas Especiales.svg" alt="Malteada Oreo">
+                        <div class="card-details"><h3>Malteada Oreo</h3></div>
+                        <div class="card-footer-price"><span class="price">$13.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Malteada Milo" data-price="$13.000">
+                        <img src="Malteadas Especiales.svg" alt="Malteada Milo">
+                        <div class="card-details"><h3>Malteada Milo</h3></div>
+                        <div class="card-footer-price"><span class="price">$13.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Malteada Brownie" data-price="$13.000">
+                        <img src="Malteadas Especiales.svg" alt="Malteada Brownie">
+                        <div class="card-details"><h3>Malteada Brownie</h3></div>
+                        <div class="card-footer-price"><span class="price">$13.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Malteada Maracumango" data-price="$13.000">
+                        <img src="Malteadas Especiales.svg" alt="Malteada Maracumango">
+                        <div class="card-details"><h3>Malteada Maracumango</h3></div>
+                        <div class="card-footer-price"><span class="price">$13.000</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel Obleas -->
+            <div id="obleas" class="category-panel">
+                <div class="menu-subcategory-title"><h3>✨ Obleas Dulce Tentación ✨</h3></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Oblea Sencilla" data-price="$4.500">
+                        <div class="card-details">
+                            <h3>Oblea Sencilla</h3>
+                            <p>Arequipe, Queso, Mora.</p>
+                        </div>
+                        <div class="card-footer-price"><span class="price">$4.500</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Oblea con Fresa" data-price="$8.500">
+                        <img src="Obleas.svg" alt="Oblea con Fresa">
+                        <div class="card-details">
+                            <h3>Oblea con Fresa</h3>
+                            <p>Arequipe o Nutella, crema de la casa, Fresa, Queso.</p>
+                        </div>
+                        <div class="card-footer-price"><span class="price">$8.500</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Oblea con Fresa y Durazno" data-price="$11.000">
+                        <div class="card-details">
+                            <h3>Oblea con Fresa y Durazno</h3>
+                            <p>Arequipe o Nutella, crema de la casa, Fresa y durazno, Queso.</p>
+                        </div>
+                        <div class="card-footer-price"><span class="price">$11.000</span></div>
+                    </div>
+                    <div class="product-card clickable" data-product="Oblea con Helado" data-price="$14.500">
+                        <div class="card-details">
+                            <h3>Oblea con Helado</h3>
+                            <p>Arequipe o Nutella, Crema de la casa, Queso, Fresa-kiwi-durazno-banano, salsa de mora, helado.</p>
+                        </div>
+                        <div class="card-footer-price"><span class="price">$14.500</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel Bebidas -->
+            <div id="bebidas" class="category-panel">
+                <div class="menu-subcategory-title"><h3>✨ Jugos Naturales ✨</h3></div>
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Jugo en Agua" data-price="$6.000"><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500" alt="Jugo"><div class="card-details"><h3>Preparación en Agua</h3><p>Refrescante y natural</p></div><div class="card-footer-price"><span class="price">$6.000</span></div></div>
+                    <div class="product-card clickable" data-product="Jugo en Leche" data-price="$7.000"><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500" alt="Jugo"><div class="card-details"><h3>Preparación en Leche</h3><p>Cremoso y delicioso</p></div><div class="card-footer-price"><span class="price">$7.000</span></div></div>
+                </div>
+            </div>
+
+            <!-- Panel Cafetería -->
+            <div id="cafeteria" class="category-panel">
+                <div class="products-grid">
+                    <div class="product-card clickable" data-product="Tinto Montañero" data-price="$1.500"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Tinto Montañero</h3></div><div class="card-footer-price"><span class="price">$1.500</span></div></div>
+                    <div class="product-card clickable" data-product="Tinto Clásico" data-price="$1.500"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Tinto Clásico</h3></div><div class="card-footer-price"><span class="price">$1.500</span></div></div>
+                    <div class="product-card clickable" data-product="Cafe con Leche" data-price="$2.000"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Cafe con Leche</h3></div><div class="card-footer-price"><span class="price">$2.000</span></div></div>
+                    <div class="product-card clickable" data-product="Milo" data-price="$3.500"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Milo</h3></div><div class="card-footer-price"><span class="price">$3.500</span></div></div>
+                    <div class="product-card clickable" data-product="Aromatica Panela" data-price="$1.500"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Aromatica Panela</h3></div><div class="card-footer-price"><span class="price">$1.500</span></div></div>
+                    <div class="product-card clickable" data-product="Aromatica Frutas" data-price="$4.500"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Aromatica Frutas</h3></div><div class="card-footer-price"><span class="price">$4.500</span></div></div>
+                    <div class="product-card clickable" data-product="Agua" data-price="$1.800"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Agua</h3></div><div class="card-footer-price"><span class="price">$1.800</span></div></div>
+                    <div class="product-card clickable" data-product="Agua con Gas" data-price="$2.500"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Agua con Gas</h3></div><div class="card-footer-price"><span class="price">$2.500</span></div></div>
+                    <div class="product-card clickable" data-product="Coca-Cola 350ml" data-price="$3.000"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Cafe"><div class="card-details"><h3>Coca-Cola 350ml</h3></div><div class="card-footer-price"><span class="price">$3.000</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-distributed">
+        <p>&copy; 2026 Dulce Tentación - Heladería, Frutería y Cafetería. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- MODAL 1: ESPECIFICACIONES DEL PRODUCTO -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="product-selected-name">Nombre del Producto</h3>
+            
+            <form id="realizar-pedido-form">
+                <input type="hidden" id="hidden-product-name">
+                <input type="hidden" id="hidden-product-price">
+                
+                <div id="flavor-container" class="dynamic-flavor-box" style="display: none;">
+                    <label for="flavor-select"><strong>Selecciona la base:</strong></label>
+                    <select id="flavor-select">
+                        <option value="Arequipe">Arequipe</option>
+                        <option value="Nutella">Nutella</option>
+                    </select>
+                    <div class="checkbox-card-wrapper">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="extra-topping-check" style="width: auto; margin-right: 10px;"> 
+                            ¿Deseas ambas bases? (+ $500)
+                        </label>
+                    </div>
+                </div>
+
+                <div id="juice-flavor-container" class="dynamic-flavor-box" style="display: none;">
+                    <label for="juice-flavor-select"><strong>Selecciona el sabor del jugo:</strong></label>
+                    <select id="juice-flavor-select">
+                        <option value="Mora">Mora</option>
+                        <option value="Fresa">Fresa</option>
+                        <option value="Guanábana">Guanábana</option>
+                        <option value="Lulo">Lulo</option>
+                        <option value="Durazno">Durazno</option>
+                        <option value="Mango">Mango</option>
+                        <option value="Frutos Rojos">Frutos Rojos</option>
+                        <option value="Frutos Amarillos">Frutos Amarillos</option>
+                        <option value="Maracuyá">Maracuyá</option>
+                    </select>
+                </div>
+
+                <label for="cust-mesa">Número de Mesa</label>
+                <input type="number" id="cust-mesa" placeholder="Ej: 5" required>
+                
+                <label for="tipo-pedido">Tipo de Pedido</label>
+                <select id="tipo-pedido">
+                    <option value="Comer aquí">Comer aquí</option>
+                    <option value="Para llevar">Para llevar</option>
+                </select>
+                
+                <label for="cust-note">Alguna nota especial</label>
+                <textarea id="cust-note" placeholder="Ej: Con crema de leche extra, bien frío..."></textarea>
+                
+                <button type="submit" class="submit-order-btn action-btn" style="margin-top: 15px; width: 100%;">Añadir al pedido</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- BOTÓN FLOTANTE CARRITO -->
+    <button id="view-cart-btn" class="float-btn">🛒 Ver Pedido (<span id="cart-count">0</span>)</button>
+
+    <!-- MODAL 2: VISTA GENERAL Y CONFIRMACIÓN DEL CARRITO -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-cart-btn">&times;</span>
+            <h2 font-family="var(--font-heading)" style="color: var(--primary-color); margin-bottom: 15px;">Tu Pedido Actual</h2>
+            
+            <div id="cart-items-list"></div>
+            <hr style="margin: 15px 0; border: 0; border-top: 1px solid #ddd;">
+            <div id="cart-total" style="font-weight: bold; font-size: 1.2em; margin-bottom: 15px;"></div>
+            
+            <button id="confirm-all-btn" class="action-btn" style="width: 100%;">Confirmar y Enviar Pedido</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
